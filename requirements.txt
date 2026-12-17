@@ -1,0 +1,2 @@
+# Local demo uses Python 3.10+ standard library only.
+# Cloud loading uses the Google Cloud SDK bq command.
